@@ -1,12 +1,21 @@
-# Ai_into_production
+# heathcareAI-SaaS
 
-Production ready code setup that can be replicated in real company production.
+A healthcare application that:
 
-## SaaS
+- Takes doctor's consultation notes as input
+- Generates professional summaries for medical records
+- Creates actionable next steps for the doctor
+- Drafts patient-friendly email communications
+- Uses structured forms with date pickers
+- Streams AI-generated content in real time
 
-This is a Next.js project bootstrapped with `create-next-app`.
+## Getting Started
 
-### Getting Started
+Install dependencies:
+
+```bash
+npm install
+```
 
 Run the development server:
 
@@ -14,6 +23,6 @@ Run the development server:
 npm run dev
 ```
 
-Open http://localhost:3000 with your browser to see the result.
+Open http://localhost:3000 with your browser.
 
-The main page is in `pages/index.tsx`. The Python API entrypoint is in `api/index.py`.
+The main page is in `pages/index.tsx`. The protected consultation tool is in `pages/product.tsx`, and the Python API entrypoint is in `api/index.py`.
