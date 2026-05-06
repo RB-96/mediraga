@@ -1,5 +1,7 @@
 # MediRaga Healthcare AI SaaS
 
+MediRaga is a medical consultation assistant that helps doctors curate consultation information, generate patient-friendly communication, and prepare for future patient-uploaded report workflows.
+
 A healthcare application that:
 
 - Takes doctor's consultation notes as input

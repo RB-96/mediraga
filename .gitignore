@@ -112,7 +112,7 @@ marimo/_lsp/
 __marimo__/
 .streamlit/secrets.toml
 
-# Local files
+# Local secrets and machine files
 .DS_Store
 *.pem
 .env
